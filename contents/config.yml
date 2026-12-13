@@ -1,5 +1,8 @@
-title: Wang Yaoyang's Homepage
-page-top-title: Wang Yaoyang
-top-section-bg-text: Intelligent Transportation Systems
-home-subtitle: Wang Yaoyang&ensp;|&ensp;王耀阳
-# copyright-text: '&copy; Sen Li 2023-2024. All Rights Reserved.'
+# Edit the values below to personalize the homepage.
+title: "Wang Yaoyang | Academic Homepage"
+page-top-title: "Wang Yaoyang"
+hero-eyebrow: "ACADEMIC PROFILE"
+top-section-bg-text: "Computer Vision & Traffic Safety"
+hero-description: "Computer vision · UAV-based traffic perception · Traffic risk identification and assessment"
+home-subtitle: "Wang Yaoyang | 王耀阳"
+copyright-text: "© Wang Yaoyang. All Rights Reserved."

@@ -1,69 +1,37 @@
+# Wang Yaoyang | Academic Homepage
 
+Personal academic homepage: <https://yking233.github.io/>
 
-![Github Forks](https://img.shields.io/github/forks/senli1073/senli1073.github.io?style=flat)
-![Github Stars](https://img.shields.io/github/stars/senli1073/senli1073.github.io?style=flat)
-![License](https://img.shields.io/github/license/senli1073/senli1073.github.io)
-![Last Commit](https://img.shields.io/github/last-commit/senli1073/senli1073.github.io)
+This website is based on the original academic homepage template and keeps its lightweight GitHub Pages workflow. Content is stored in Markdown and YAML files; no build step is required.
 
-# A simple Github Pages template for academic personal website.
+## Quick editing guide
 
-## Preview
-[![Screenshot of the Website](https://raw.githubusercontent.com/senli1073/senli1073.github.io/main/screenshot_full.png)](https://senli1073.github.io/)
+- `contents/home.md` — biography, education, and research interests.
+- `contents/projects.md` — research project cards and image paths.
+- `contents/publications.md` — publications.
+- `contents/awards.md` — awards.
+- `contents/config.yml` — site title, hero text, and footer text.
+- `static/assets/img/photo.png` — current profile-image placeholder.
+- `static/assets/img/background.jpeg` — hero background image.
+- `static/assets/img/projects/` — project image placeholders.
+- `static/css/main.css` — custom visual theme.
 
+For detailed instructions in Chinese, see [`编辑指南_中文.md`](./编辑指南_中文.md).
 
-## Introduction
+## Preview locally
 
-This is an academic personal website template based on [bootstrap](https://github.com/StartBootstrap/startbootstrap-new-age).
+Run a local server from the project root (the folder containing `index.html`):
 
-The template is designed to integrate Markdown files as content input.  There's no need to compile the webpage before deployment.  Upon loading, the Markdown files are automatically parsed and embedded into the page.
-
-This template supports LaTeX formula input. You can use `$...$` and `\(...\)` as delimiters for inline-math, or use `$$...$$` and `\[...\]` as delimiters for display-math. Macros such as `\ref{...}`, `\eqref{...}`, and `\begin{equation}...\end{equation}` are also supported. See [MathJax](https://docs.mathjax.org/en/latest/index.html) for more details.
-
-:milky_way: Demo: https://senli1073.github.io/
-
-
-## Getting Start
-### 1. Fork this repository
-The repository name should be `<username>.github.io`, which will also be your website's URL.
-
-
-### 2. Edit page content
-
-(1) Go to the folder where you want to store your project, and clone the new repository:
-```
-git clone https://github.com/<username>/<username>.github.io.git
-```
-The directory structure is as follows:
-
-```.
-.
-├── contents
-└── static
-    ├── assets
-    │   └── img
-    ├── css
-    └── js
+```bash
+python -m http.server 8000
 ```
 
-(2) Modify the content of each section, which corresponds to `contents/*.md`.
+Then open <http://localhost:8000/>. A local server is needed because the page fetches Markdown and YAML files.
 
-(3) Adjust the title, copyright information, and other text of the website in `contents/config.yml`
+## Publish
 
-(4) Replace background image and photo with new ones for your web pages in `static/assets/img/`
+Commit the changes to the `main` branch in GitHub Desktop, then click **Push origin**. GitHub Pages will deploy the updated site automatically.
 
-(5) Push it: 
-```
-git commit -am 'init'
-git push
-```
+## Credits
 
-
-### 3. Enjoy
-
-Fire up a browser and go to `https://<username>.github.io`
-
-
-
-## License
-
-Copyright Sen Li, 2023. Licensed under an MIT license. You can copy and mess with this template.
+The original project structure is based on the academic homepage template by Sen Li. The upstream template's MIT license is retained in `LICENSE`.

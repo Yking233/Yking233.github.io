@@ -203,3 +203,12 @@ a:hover { color: var(--academic-navy); text-decoration: underline; }
     .hero-actions { gap: .55rem; }
     .hero-button { padding: .62rem .75rem; font-size: .77rem; }
 }
+
+/* Keep the hero title on one line on desktop */
+@media (min-width: 1100px) {
+    .hero-section h1 {
+        max-width: none;
+        font-size: clamp(2.4rem, 4vw, 3.3rem);
+        white-space: nowrap;
+    }
+}
